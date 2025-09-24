@@ -1,6 +1,7 @@
 import AnnouncementBar from '@/components/AnnouncementBar'
 import LogoWithTagline from '@/components/LogoWithTagline'
 import NavBar from '@/components/Navbar'
+import UploadOCRCompliance from '@/components/UploadImage'
 import UploadImage from '@/components/UploadImage'
 
 import React from 'react'
@@ -11,7 +12,7 @@ const UploadPage = () => {
         <AnnouncementBar/>
         <LogoWithTagline/>
         <NavBar/>
-       <UploadImage/>
+      <UploadOCRCompliance/>
     </div>
   )
 }
